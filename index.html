@@ -1068,7 +1068,7 @@
       "rgba(235, 64, 82, 0.72)",
       "rgba(165, 22, 48, 0.75)"
     ];
-    for (let i = 0; i < 36; i++) {
+    for (let i = 0; i < 25; i++) {
       const petal = document.createElement("span");
       petal.className = "petal";
       const size = 6 + Math.random() * 8;
@@ -1076,7 +1076,7 @@
       petal.style.height = `${size * 0.65}px`;
       petal.style.left = `${Math.random() * 100}%`;
       petal.style.background = petalColors[i % petalColors.length];
-      petal.style.animationDuration = `${6 + Math.random() * 6}s`;
+      petal.style.animationDuration = `${10 + Math.random() * 6}s`;
       petal.style.animationDelay = `${Math.random() * 8}s`;
       petal.style.setProperty("--drift", `${(Math.random() - 0.5) * 90}px`);
       petal.style.setProperty("--spin", `${(Math.random() > 0.5 ? 1 : -1) * (220 + Math.random() * 260)}deg`);
